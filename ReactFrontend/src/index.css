@@ -157,8 +157,14 @@ a { color: inherit; text-decoration: none; }
   background: var(--white);
 }
 
-.detailed-link-btn {
+.sidebar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   margin-top: 2rem;
+}
+
+.detailed-link-btn {
   align-self: flex-start;
   background: transparent;
   border: 1px solid rgba(100,255,218,0.45);

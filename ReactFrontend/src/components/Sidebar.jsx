@@ -25,13 +25,23 @@ export default function Sidebar({ hero, contact, onOpenDetailed }) {
               <li><a href="#contact" className="nav-link"><span className="line"></span>Contact</a></li>
             </ul>
           </nav>
-          <button
-            type="button"
-            className="detailed-link-btn"
-            onClick={onOpenDetailed}
-          >
-            View Full Portfolio &rarr;
-          </button>
+          <div className="sidebar-actions">
+            <button
+              type="button"
+              className="detailed-link-btn"
+              onClick={onOpenDetailed}
+            >
+              View Full Portfolio &rarr;
+            </button>
+            <a
+              className="detailed-link-btn"
+              href="/Louis_Sanyenni_Resume.pdf"
+              target="_blank"
+              rel="noopener"
+            >
+              Resume
+            </a>
+          </div>
         </div>
         <div className="sidebar-socials">
           {contact?.github && (

@@ -49,6 +49,14 @@ export default function DetailedPortfolio({ hero, contact, onBack }) {
           <a href="#v4-jobs"><span>02.</span>Experience</a>
           <a href="#v4-work"><span>03.</span>Work</a>
           <a href="#v4-contact"><span>04.</span>Contact</a>
+          <a
+            className="v4-switch-btn"
+            href="/Louis_Sanyenni_Resume.pdf"
+            target="_blank"
+            rel="noopener"
+          >
+            Resume
+          </a>
           <button type="button" className="v4-switch-btn" onClick={onBack}>
             &larr; Minimal View
           </button>

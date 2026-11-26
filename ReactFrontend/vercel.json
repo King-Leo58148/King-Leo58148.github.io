@@ -9,7 +9,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!sitemap\\.xml|robots\\.txt|google[^/]*\\.html|assets/).*)",
+      "source": "/((?!sitemap\\.xml|robots\\.txt|google[^/]*\\.html|assets/|.*\\.pdf).*)",
       "destination": "/index.html"
     }
   ]
