@@ -5,85 +5,93 @@
 4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
 5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
 6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >> endobj
-7 0 obj << /Length 8878 >>
+7 0 obj << /Length 9791 >>
 stream
-BT /F2 15.5 Tf 0.06 0.06 0.06 rg 1 0 0 1 209.7 756.0 Tm (LOUIS SANYENNI APARKWON) Tj ET
-BT /F1 8.4 Tf 0.22 0.22 0.22 rg 1 0 0 1 110.4 741.0 Tm (Kumasi, Ghana  |  lsanyenni@gmail.com  |  0207113678  |  linkedin.com/in/louis-sanyenni-08b230348) Tj ET
-BT /F1 8.4 Tf 0.07 0.33 0.80 rg 1 0 0 1 199.2 730.0 Tm (github.com/King-Leo58148  |  louissanyenni.vercel.app) Tj ET
-1.10 w 0.15 0.15 0.15 RG 40.0 723.0 m 572.0 723.0 l S
-BT /F2 9.8 Tf 0.06 0.06 0.06 rg 1 0 0 1 40.0 709.0 Tm (EDUCATION) Tj ET
-0.60 w 0.75 0.75 0.75 RG 40.0 705.0 m 572.0 705.0 l S
-BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 693.0 Tm (Kwame Nkrumah University of Science and Technology \(KNUST\) - Kumasi, Ghana) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 513.5 693.0 Tm (Expected 2028) Tj ET
-BT /F1 8.6 Tf 0.25 0.25 0.25 rg 1 0 0 1 40.0 682.0 Tm (B.Sc. in Computer Science  |  Coursework: DSA, Database Systems, Software Engineering, Java, Numerical Methods) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 670.0 Tm (IPMC - Ghana  |  Incoming Professional Development Student) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 670.0 Tm (2026) Tj ET
-BT /F2 9.8 Tf 0.06 0.06 0.06 rg 1 0 0 1 40.0 655.0 Tm (TECHNICAL SKILLS) Tj ET
-0.60 w 0.75 0.75 0.75 RG 40.0 651.0 m 572.0 651.0 l S
-BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 639.0 Tm (Languages:) Tj ET
-BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 639.0 Tm (Python, Java \(21\), JavaScript, SQL, C++) Tj ET
-BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 627.5 Tm (Backend & Frameworks:) Tj ET
-BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 627.5 Tm (Django, Django REST Framework, Spring Boot, JPA/Hibernate, Django Channels, WebSockets, REST APIs) Tj ET
-BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 616.0 Tm (Databases & Caching:) Tj ET
-BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 616.0 Tm (PostgreSQL, MySQL, SQLite, Redis) Tj ET
-BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 604.5 Tm (Cloud, Hosting & DevOps:) Tj ET
-BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 604.5 Tm (Render, Vercel, GitHub Actions, Docker, Git, GitHub) Tj ET
-BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 593.0 Tm (Auth & Third-Party APIs:) Tj ET
-BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 593.0 Tm (JWT \(Access/Refresh & Token Blacklisting\), Paystack, MTN MoMo API, Appruve, Cloudinary) Tj ET
-BT /F2 9.8 Tf 0.06 0.06 0.06 rg 1 0 0 1 40.0 577.5 Tm (PROJECTS) Tj ET
-0.60 w 0.75 0.75 0.75 RG 40.0 573.5 m 572.0 573.5 l S
-BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 561.5 Tm (Darklynk - Sole Backend Engineer \(darklynk.vercel.app\)) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 561.5 Tm (2026) Tj ET
-BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 551.0 Tm (Python, Django, Django REST Framework, Django Channels, WebSockets, Redis) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 540.5 Tm (- Engineered a zero-persistence, ephemeral real-time chat backend supporting anonymous room creation and live messaging with) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 530.2 Tm (  zero stored message history or user accounts.) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 519.9 Tm (- Implemented low-latency WebSocket room routing and Redis-backed channel layers via Django Channels to handle concurrent) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 509.6 Tm (  real-time connections reliably.) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 499.3 Tm (- Collaborated with a frontend engineer across decoupled deployments \(Vercel frontend + Render backend\), owning API contracts,) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 489.0 Tm (  CORS security, and production uptime.) Tj ET
-BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 475.7 Tm (Nkoso - Backend Developer \(CodeFest 2026, 5-Member Team\)) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 475.7 Tm (2026) Tj ET
-BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 465.2 Tm (Java 21, Spring Boot, Spring Data JPA, PostgreSQL, JWT, Paystack, MTN MoMo API, Appruve, Cloudinary) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 454.7 Tm (- Architected a Spring Boot investment marketplace backend enabling informal business owners to submit pitches, receive bids,) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 444.4 Tm (  and track deal repayments end-to-end.) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 434.1 Tm (- Secured multi-role access across 10+ REST controllers using stateless JWT authentication, refresh token rotation, and token) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 423.8 Tm (  blacklisting.) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 413.5 Tm (- Integrated Paystack and MTN MoMo payment workflows alongside Appruve Ghana Card verification and Cloudinary media storage) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 403.2 Tm (  for KYC and deal documentation.) Tj ET
-BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 389.9 Tm (Campus Marketplace API - Backend Developer) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 389.9 Tm (2026) Tj ET
-BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 379.4 Tm (Python, Django REST Framework, PostgreSQL, JWT) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 368.9 Tm (- Built a student-focused classifieds backend supporting authenticated product listings, favorites, private buyer-seller) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 358.6 Tm (  messaging, and content moderation endpoints.) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 348.3 Tm (- Enforced role-scoped permissions and JWT authentication across marketplace resources to protect user transactions and) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 338.0 Tm (  listing integrity.) Tj ET
-BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 324.7 Tm (Real-Time Chat API - Backend Developer) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 324.7 Tm (2026) Tj ET
-BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 314.2 Tm (Python, Django Channels, WebSockets, Redis, PostgreSQL) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 303.7 Tm (- Developed a persistent group messaging service supporting named chat rooms, live message broadcasting, emoji reactions, and) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 293.4 Tm (  join/leave presence events.) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 283.1 Tm (- Paired Redis channel layers with relational persistence and REST room-management endpoints to combine real-time delivery) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 272.8 Tm (  with reliable history retrieval.) Tj ET
-BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 259.5 Tm (Developer Portfolio & Studio CMS - Full-Stack Developer \(louissanyenni.vercel.app\)) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 259.5 Tm (2026) Tj ET
-BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 249.0 Tm (Python, Django REST Framework, React, Vite, PostgreSQL, Render, Vercel) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 238.5 Tm (- Built a decoupled portfolio API and custom staff-authenticated CMS dashboard \(/dashboard/\) for managing projects, skills,) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 228.2 Tm (  experience, and profile media.) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 217.9 Tm (- Migrated production hosting to Render + PostgreSQL and Vercel with automated GitHub Actions health checks and client-side) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 207.6 Tm (  stale-while-revalidate caching.) Tj ET
-BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 194.3 Tm (Photo Vault API - Backend Developer) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 194.3 Tm (2025) Tj ET
-BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 183.8 Tm (Python, Django REST Framework, MySQL, Redis, Cloudinary) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 173.3 Tm (- Built a secure photo management REST API supporting signed uploads, album organization, privacy controls, and rate-limited) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 163.0 Tm (  token authentication.) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 152.7 Tm (- Offloaded binary media storage to Cloudinary and introduced Redis caching to keep metadata retrieval fast under repeated) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 142.4 Tm (  requests.) Tj ET
-BT /F2 9.8 Tf 0.06 0.06 0.06 rg 1 0 0 1 40.0 129.1 Tm (COMPETITIONS & LEADERSHIP) Tj ET
-0.60 w 0.75 0.75 0.75 RG 40.0 125.1 m 572.0 125.1 l S
-BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 113.1 Tm (KNUST Software Competition \(CodeFest / CodeQuest 2026\) - Backend Lead, 5-Member Team) Tj ET
-BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 113.1 Tm (2026) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 102.6 Tm (- Led backend architecture, database modeling, and third-party payment/identity API integrations under strict competition) Tj ET
-BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 92.3 Tm (  deadlines to deliver production-ready prototypes.) Tj ET
+BT /F2 15.5 Tf 0.06 0.06 0.06 rg 1 0 0 1 209.7 762.0 Tm (LOUIS SANYENNI APARKWON) Tj ET
+BT /F1 8.4 Tf 0.22 0.22 0.22 rg 1 0 0 1 110.4 747.0 Tm (Kumasi, Ghana  |  lsanyenni@gmail.com  |  0207113678  |  linkedin.com/in/louis-sanyenni-08b230348) Tj ET
+BT /F1 8.4 Tf 0.07 0.33 0.80 rg 1 0 0 1 199.2 736.0 Tm (github.com/King-Leo58148  |  louissanyenni.vercel.app) Tj ET
+1.10 w 0.15 0.15 0.15 RG 40.0 729.0 m 572.0 729.0 l S
+BT /F2 9.8 Tf 0.06 0.06 0.06 rg 1 0 0 1 40.0 715.0 Tm (EDUCATION) Tj ET
+0.60 w 0.75 0.75 0.75 RG 40.0 711.0 m 572.0 711.0 l S
+BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 699.0 Tm (Kwame Nkrumah University of Science and Technology \(KNUST\) - Kumasi, Ghana) Tj ET
+BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 513.5 699.0 Tm (Expected 2028) Tj ET
+BT /F1 8.6 Tf 0.25 0.25 0.25 rg 1 0 0 1 40.0 688.0 Tm (B.Sc. in Computer Science  |  Coursework: DSA, Database Systems, Software Engineering, Java, Numerical Methods) Tj ET
+BT /F2 9.8 Tf 0.06 0.06 0.06 rg 1 0 0 1 40.0 673.0 Tm (EXPERIENCE) Tj ET
+0.60 w 0.75 0.75 0.75 RG 40.0 669.0 m 572.0 669.0 l S
+BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 657.0 Tm (IPMC Ghana - Intern) Tj ET
+BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 486.5 657.0 Tm (Sep 2026 - Oct 2026) Tj ET
+BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 646.5 Tm (- Completed a 5-week internship working with the Ebizframe ERP Suite across Procurement, Sales, Inventory Management, Finance,) Tj ET
+BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 636.4 Tm (  and System Administration.) Tj ET
+BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 626.3 Tm (- Gained hands-on exposure to Oracle Database, Oracle APEX, and React while connecting ERP workflows with enterprise data) Tj ET
+BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 616.2 Tm (  management.) Tj ET
+BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 606.1 Tm (- Collaborated with fellow interns on knowledge sharing and team problem-solving to map technology to real-world business) Tj ET
+BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 596.0 Tm (  operations.) Tj ET
+BT /F2 9.8 Tf 0.06 0.06 0.06 rg 1 0 0 1 40.0 581.9 Tm (TECHNICAL SKILLS) Tj ET
+0.60 w 0.75 0.75 0.75 RG 40.0 577.9 m 572.0 577.9 l S
+BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 565.9 Tm (Languages:) Tj ET
+BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 565.9 Tm (Python, Java \(21\), JavaScript, SQL, C++) Tj ET
+BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 554.4 Tm (Backend & Frameworks:) Tj ET
+BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 554.4 Tm (Django, Django REST Framework, Spring Boot, JPA/Hibernate, Django Channels, WebSockets, REST APIs) Tj ET
+BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 542.9 Tm (Databases & Caching:) Tj ET
+BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 542.9 Tm (PostgreSQL, MySQL, Oracle Database, SQLite, Redis) Tj ET
+BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 531.4 Tm (Cloud, Hosting & DevOps:) Tj ET
+BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 531.4 Tm (Render, Vercel, GitHub Actions, Docker, Git, GitHub) Tj ET
+BT /F2 8.8 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 519.9 Tm (Auth & Third-Party APIs:) Tj ET
+BT /F1 8.8 Tf 0.15 0.15 0.15 rg 1 0 0 1 162.0 519.9 Tm (JWT \(Access/Refresh & Token Blacklisting\), Paystack, MTN MoMo API, Appruve, Cloudinary) Tj ET
+BT /F2 9.8 Tf 0.06 0.06 0.06 rg 1 0 0 1 40.0 504.4 Tm (PROJECTS) Tj ET
+0.60 w 0.75 0.75 0.75 RG 40.0 500.4 m 572.0 500.4 l S
+BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 488.4 Tm (Darklynk - Sole Backend Engineer \(darklynk.vercel.app\)) Tj ET
+BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 488.4 Tm (2026) Tj ET
+BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 477.9 Tm (Python, Django, Django REST Framework, Django Channels, WebSockets, Redis) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 467.4 Tm (- Engineered a zero-persistence, ephemeral real-time chat backend supporting anonymous room creation and live messaging with) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 457.9 Tm (  zero stored message history or user accounts.) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 448.4 Tm (- Implemented low-latency WebSocket room routing and Redis-backed channel layers via Django Channels to handle concurrent) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 438.9 Tm (  real-time connections reliably.) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 429.4 Tm (- Collaborated with a frontend engineer across decoupled deployments \(Vercel frontend + Render backend\), owning API contracts,) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 419.9 Tm (  CORS security, and production uptime.) Tj ET
+BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 408.4 Tm (Nkoso - Backend Developer \(CodeFest 2026, 5-Member Team\)) Tj ET
+BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 408.4 Tm (2026) Tj ET
+BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 397.9 Tm (Java 21, Spring Boot, Spring Data JPA, PostgreSQL, JWT, Paystack, MTN MoMo API, Appruve, Cloudinary) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 387.4 Tm (- Architected a Spring Boot investment marketplace backend enabling informal business owners to submit pitches, receive bids,) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 377.9 Tm (  and track deal repayments end-to-end.) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 368.4 Tm (- Secured multi-role access across 10+ REST controllers using stateless JWT authentication, refresh token rotation, and token) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 358.9 Tm (  blacklisting.) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 349.4 Tm (- Integrated Paystack and MTN MoMo payment workflows alongside Appruve Ghana Card verification and Cloudinary media storage for) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 339.9 Tm (  KYC and deal documentation.) Tj ET
+BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 328.4 Tm (Campus Marketplace API - Backend Developer) Tj ET
+BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 328.4 Tm (2026) Tj ET
+BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 317.9 Tm (Python, Django REST Framework, PostgreSQL, JWT) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 307.4 Tm (- Built a student-focused classifieds backend supporting authenticated product listings, favorites, private buyer-seller) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 297.9 Tm (  messaging, and content moderation endpoints.) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 288.4 Tm (- Enforced role-scoped permissions and JWT authentication across marketplace resources to protect user transactions and listing) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 278.9 Tm (  integrity.) Tj ET
+BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 267.4 Tm (Real-Time Chat API - Backend Developer) Tj ET
+BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 267.4 Tm (2026) Tj ET
+BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 256.9 Tm (Python, Django Channels, WebSockets, Redis, PostgreSQL) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 246.4 Tm (- Developed a persistent group messaging service supporting named chat rooms, live message broadcasting, emoji reactions, and) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 236.9 Tm (  join/leave presence events.) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 227.4 Tm (- Paired Redis channel layers with relational persistence and REST room-management endpoints to combine real-time delivery with) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 217.9 Tm (  reliable history retrieval.) Tj ET
+BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 206.4 Tm (Developer Portfolio & Studio CMS - Full-Stack Developer \(louissanyenni.vercel.app\)) Tj ET
+BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 206.4 Tm (2026) Tj ET
+BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 195.9 Tm (Python, Django REST Framework, React, Vite, PostgreSQL, Render, Vercel) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 185.4 Tm (- Built a decoupled portfolio API and custom staff-authenticated CMS dashboard \(/dashboard/\) for managing projects, skills,) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 175.9 Tm (  experience, and profile media.) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 166.4 Tm (- Migrated production hosting to Render + PostgreSQL and Vercel with automated GitHub Actions health checks and client-side) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 156.9 Tm (  stale-while-revalidate caching.) Tj ET
+BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 145.4 Tm (Photo Vault API - Backend Developer) Tj ET
+BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 145.4 Tm (2025) Tj ET
+BT /F3 8.3 Tf 0.28 0.28 0.28 rg 1 0 0 1 40.0 134.9 Tm (Python, Django REST Framework, MySQL, Redis, Cloudinary) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 124.4 Tm (- Built a secure photo management REST API supporting signed uploads, album organization, privacy controls, and rate-limited) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 114.9 Tm (  token authentication.) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 105.4 Tm (- Offloaded binary media storage to Cloudinary and introduced Redis caching to keep metadata retrieval fast under repeated) Tj ET
+BT /F1 8.6 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 95.9 Tm (  requests.) Tj ET
+BT /F2 9.8 Tf 0.06 0.06 0.06 rg 1 0 0 1 40.0 84.4 Tm (COMPETITIONS & LEADERSHIP) Tj ET
+0.60 w 0.75 0.75 0.75 RG 40.0 80.4 m 572.0 80.4 l S
+BT /F2 9.2 Tf 0.10 0.10 0.10 rg 1 0 0 1 40.0 68.4 Tm (KNUST Software Competition \(CodeFest / CodeQuest 2026\) - Backend Lead, 5-Member Team) Tj ET
+BT /F2 9.0 Tf 0.10 0.10 0.10 rg 1 0 0 1 554.0 68.4 Tm (2026) Tj ET
+BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 57.9 Tm (- Led backend architecture, database modeling, and third-party payment/identity API integrations under strict competition) Tj ET
+BT /F1 8.7 Tf 0.15 0.15 0.15 rg 1 0 0 1 44.0 47.6 Tm (  deadlines to deliver production-ready prototypes.) Tj ET
 endstream
 endobj
 xref
@@ -98,5 +106,5 @@ xref
 0000000484 00000 n 
 trailer << /Size 8 /Root 1 0 R >>
 startxref
-9414
+10327
 %%EOF
